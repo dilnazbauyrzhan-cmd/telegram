@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram</title>
+<style>
+body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  max-width: 420px;
+  margin: auto;
+}
+
+
+.header {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.left, .right, .center {
+  font-size: 18px;
+}
+
+
+.search {
+  background-color: rgb(31, 31, 31);
+  padding: 10px;
+}
+
+.search input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(50, 50, 50);
+  color: white;
+}
+
+
+.Chats {
+  background-color: black;
+  padding-bottom: 70px; 
+}
+
+.chat {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid rgb(49, 49, 49);
+}
+
+.chat img {
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  margin-right: 10px;
+}
+.info h3{
+margin: 0;
+font-size: 15px;
+}
+.info p{
+    margin: 3px;
+    font-size: 13px;
+    color: gray;
+}
+.bottom{
+display: flex;
+justify-content: space-around;
+align-items: center;
+bottom: 0;
+background-color: black;
+width: 100%;
+padding: 10px 0;
+border-top: 1px solid gray;
+}
+.bottom div{
+    font-size: 15px;
+}
+.active{
+    color: rgb(56, 163, 250);
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="left">Изм.</div>
+  <div class="center">Чаты</div>
+  <div class="right">✏️</div>
+</div>
+
+
+<div class="search">
+  <input type="text" placeholder="Поиск">
+</div>
+
+
+<div class="Chats">
+
+  <div class="chat">
+    <img src="1.jpg" alt="">
+    <div class="info">
+      <h3>Reveur Lunaire</h3>
+      <p>Фотография</p>
+    </div>
+  </div>
+
+  <div class="chat">
+    <img src="2.jpg" alt="">
+    <div class="info">
+      <h3>LU Study Abroad</h3>
+      <p>CROSS CULTURE PROGRAM(ССР)</p>
+    </div>
+  </div>
+
+  <div class="chat">
+    <img src="3.jpg" alt="">
+    <div class="info">
+      <h3>ReadX JIHC</h3>
+      <p>ReadX Special басталып жатыр!</p>
+    </div>
+  </div>
+
+  <div class="chat">
+    <img src="4.jpg" alt="">
+    <div class="info">
+      <h3>moon🌙</h3>
+      <p>Фотография</p>
+    </div>
+  </div>
+
+  <div class="chat">
+    <img src="6.jpg" alt="">
+    <div class="info">
+      <h3>Community Zhambyl Hub</h3>
+      <p>Жаңа идеялар мен прогрестің күші...</p>
+    </div>
+  </div>
+
+  <div class="chat">
+    <img src="5.jpg" alt="">
+    <div class="info">
+      <h3>F4</h3>
+      <p>2 файла с музыкой</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="bottom">
+  <div>Контакты</div>
+  <div>Звонки</div>
+  <div class="active">Чаты</div>
+  <div>Настройки</div>
+</div>
+
+</body>
+</html>
